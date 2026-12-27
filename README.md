@@ -83,12 +83,14 @@ python src/train_final.py       # -> models/saved_models/final_NOX.joblib and fi
 │   ├── train_final.py            train and save the final models
 │   └── demo.py                   live demo on 2015
 ├── models/saved_models/          final_NOX.joblib, final_CO.joblib (generated)
-└── reports/
-    ├── figures/                  all figures
-    ├── tables/                   all result tables (CSV)
-    ├── final_report.pdf          final report (IEEE format)
-    ├── progress_report.pdf
-    └── proposal.pdf
+├── reports/
+│   ├── figures/                  all figures
+│   ├── tables/                   all result tables (CSV)
+│   ├── final_report.pdf          final report (IEEE format)
+│   ├── progress_report.pdf
+│   └── proposal.pdf
+└── presentations/
+    └── GroupMLTakimi_Presentation.pptx   final presentation slides
 ```
 
 ## Setup
