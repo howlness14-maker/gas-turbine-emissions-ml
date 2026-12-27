@@ -1,0 +1,19 @@
+Target,Model,RMSE,MAE,R2
+CO,Decision Tree,1.919,0.98,0.251
+CO,Linear Regression,1.655,0.954,0.469
+CO,Mean baseline,2.363,1.303,-0.069
+CO,Random Forest,1.42,0.833,0.61
+CO,Ridge,1.628,0.92,0.488
+CO,XGBoost,1.46,0.851,0.584
+CO (log target),Decision Tree,2.154,0.975,-0.052
+CO (log target),Linear Regression,1.603,0.872,0.51
+CO (log target),Mean baseline,2.453,1.27,-0.15
+CO (log target),Random Forest,1.473,0.798,0.579
+CO (log target),Ridge,1.596,0.864,0.515
+CO (log target),XGBoost,1.424,0.801,0.61
+NOX,Decision Tree,8.71,6.791,0.265
+NOX,Linear Regression,8.937,6.651,0.31
+NOX,Mean baseline,11.904,9.231,-0.266
+NOX,Random Forest,7.895,6.26,0.394
+NOX,Ridge,9.088,6.882,0.281
+NOX,XGBoost,7.868,6.25,0.397

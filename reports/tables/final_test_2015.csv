@@ -1,0 +1,11 @@
+Target,Model,Test part,RMSE,MAE,R2,Bias
+NOX,Mean baseline,all 2015,13.027,11.117,-0.369,6.766
+NOX,Linear Regression (9 raw inputs),all 2015,9.584,7.641,0.259,5.332
+NOX,Final: XGBoost,all 2015,10.874,8.98,0.046,8.115
+NOX,Final: XGBoost,last 90% of 2015,11.114,9.231,-0.076,8.511
+NOX,Final + recalibration (bias 4.55),last 90% of 2015,8.172,6.539,0.418,3.962
+NOX,Linear Regression (9 raw inputs),last 90% of 2015,9.295,7.478,0.247,5.157
+NOX,Linear Regression + recalibration (bias 6.90),last 90% of 2015,7.928,5.805,0.452,-1.748
+CO,Mean baseline,all 2015,2.428,1.392,-0.18,-0.948
+CO,Linear Regression (9 raw inputs),all 2015,1.838,1.309,0.324,-1.132
+CO,Final: Random Forest,all 2015,1.589,1.033,0.494,-0.909

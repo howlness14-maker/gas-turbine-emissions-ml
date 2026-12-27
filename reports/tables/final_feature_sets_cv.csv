@@ -1,0 +1,31 @@
+Target,Model,Feature set,CV RMSE
+NOX,Linear Regression,raw9,8.937
+NOX,Linear Regression,all32,9.342
+NOX,Ridge,raw9,8.937
+NOX,Ridge,all32,9.326
+NOX,Decision Tree,raw9,8.497
+NOX,Decision Tree,all32,8.907
+NOX,Random Forest,raw9,7.766
+NOX,Random Forest,all32,8.001
+NOX,XGBoost,raw9,7.746
+NOX,XGBoost,all32,8.009
+CO,Linear Regression,raw9,1.655
+CO,Linear Regression,all32,1.718
+CO,Ridge,raw9,1.619
+CO,Ridge,all32,1.65
+CO,Decision Tree,raw9,1.447
+CO,Decision Tree,all32,1.508
+CO,Random Forest,raw9,1.411
+CO,Random Forest,all32,1.462
+CO,XGBoost,raw9,1.427
+CO,XGBoost,all32,1.429
+CO (log target),Linear Regression,raw9,1.603
+CO (log target),Linear Regression,all32,1.64
+CO (log target),Ridge,raw9,1.588
+CO (log target),Ridge,all32,1.617
+CO (log target),Decision Tree,raw9,1.508
+CO (log target),Decision Tree,all32,1.57
+CO (log target),Random Forest,raw9,1.465
+CO (log target),Random Forest,all32,1.528
+CO (log target),XGBoost,raw9,1.424
+CO (log target),XGBoost,all32,1.486

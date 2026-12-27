@@ -1,0 +1,19 @@
+Target,Model,CV RMSE,Best settings
+NOX,Mean baseline,11.904,-
+NOX,Linear Regression,8.937,{}
+NOX,Ridge,8.937,{'ridge__alpha': 0.01}
+NOX,Decision Tree,8.497,"{'max_depth': 8, 'min_samples_leaf': 20}"
+NOX,Random Forest,7.766,"{'max_features': 0.5, 'min_samples_leaf': 5}"
+NOX,XGBoost,7.746,"{'learning_rate': 0.01, 'max_depth': 7, 'n_estimators': 500}"
+CO,Mean baseline,2.363,-
+CO,Linear Regression,1.655,{}
+CO,Ridge,1.619,{'ridge__alpha': 100}
+CO,Decision Tree,1.447,"{'max_depth': 6, 'min_samples_leaf': 20}"
+CO,Random Forest,1.411,"{'max_features': 1.0, 'min_samples_leaf': 20}"
+CO,XGBoost,1.427,"{'learning_rate': 0.03, 'max_depth': 7, 'n_estimators': 100}"
+CO (log target),Mean baseline,2.363,-
+CO (log target),Linear Regression,1.603,{}
+CO (log target),Ridge,1.588,{'regressor__ridge__alpha': 100}
+CO (log target),Decision Tree,1.508,"{'regressor__max_depth': 8, 'regressor__min_samples_leaf': 50}"
+CO (log target),Random Forest,1.465,"{'regressor__max_features': 1.0, 'regressor__min_samples_leaf': 20}"
+CO (log target),XGBoost,1.424,"{'regressor__learning_rate': 0.03, 'regressor__max_depth': 7, 'regressor__n_estimators': 200}"

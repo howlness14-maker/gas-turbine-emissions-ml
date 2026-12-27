@@ -1,0 +1,3 @@
+Target,Bias on first 10%,RMSE plain,RMSE recalibrated,Use in final test
+NOX,7.074,9.812,5.707,True
+CO,1.047,1.155,1.357,False
